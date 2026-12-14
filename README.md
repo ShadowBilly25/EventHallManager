@@ -26,7 +26,7 @@ EventHallManager est une application web permettant de gérer les salles d'évé
 
 ## Stack technique
 
-- Java 17
+- Java 25
 - Spring Boot 3.2
 - Spring Web MVC
 - Spring Data JPA
@@ -36,7 +36,7 @@ EventHallManager est une application web permettant de gérer les salles d'évé
 
 ## Prérequis
 
-- Java 17 ou plus
+- Java 25 ou plus
 - Maven
 - PostgreSQL
 - pgAdmin (ou un client PostgreSQL)
